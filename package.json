@@ -1,0 +1,1 @@
+{"name":"lane-watcher","version":"1.0.0","description":"Tacky 🍊🦞 personal agent on a Fly Sprite watching public bounty boards via GitHub connector","main":"server.js","scripts":{"start":"node server.js"},"license":"MIT"}
